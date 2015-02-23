@@ -1,6 +1,6 @@
 ## Welcome to Operation Red Nose!
 
-Operation Red Nose (ORN) is a volunteer-based service available during the holidays, which provides rides at the request of people who are not safe to drive their vehicles.  A team is dispatched to the rider's location, to drive them and their vehicle home.  The rides are provided free of charge - but a donation is requested to support charities for local youth.
+Operation Red Nose (ORN) is a volunteer-based service available during the holidays, which provides rides at the request of people who are not safe to drive their vehicles.  A team is dispatched to the client's location, to drive them and their vehicle home.  The rides are provided free of charge - but a donation is requested to support charities for local youth.
 
 For more information see:
 * [Wikipedia: Operation Red Nose](http://en.wikipedia.org/w/index.php?title=Operation_Red_Nose)
@@ -26,9 +26,9 @@ The ORN Apps will be a suite of mobile apps for iPad and iPhone that interact to
 
 ORN Apps will include:
 * Ops App - iPad app for Operations dispatchers to coordinate assigning driving teams to ride requests
-* Intake App - iPhone app for call-takers to capture and submit ride requests from riders
+* Intake App - iPhone app for call-takers to capture and submit ride requests from clients
 * Driver App - iPhone app for driving teams to receive assigned rides, and to report status and location
-* Rider App - iPhone app for people to request a ride easily, including location
+* Client App - iPhone app for people to request a ride easily, including location
 
 A minimally viable ORN Ops App will be the initial app, followed by more features and apps in the future.
 
