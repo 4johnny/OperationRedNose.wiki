@@ -47,5 +47,8 @@ Technologies include:
 * Tab-based GUI to change perspective from rides, to teams, to the map
 
 ## Screen Wireframe Sketches
-[ORN Ops Rides](https://github.com/4johnny/OperationRedNose/blob/master/Documentation/Images/ORN-Ops-Rides-Sketch.jpg)
-![ORN Ops Rides](https://github.com/4johnny/OperationRedNose/blob/master/Documentation/Images/ORN-Ops-Rides-Sketch.jpg)
+[ORN Ops Rides Sketch](https://github.com/4johnny/OperationRedNose/blob/master/Documentation/Images/ORN-Ops-Rides-Sketch.jpg)
+![ORN Ops Rides Sketch](https://github.com/4johnny/OperationRedNose/blob/master/Documentation/Images/ORN-Ops-Rides-Sketch.jpg)
+
+[ORN Ops Teams Sketch](https://github.com/4johnny/OperationRedNose/blob/master/Documentation/Images/ORN-Ops-Teams-Sketch.jpg)
+![ORN Ops Teams Sketch](https://github.com/4johnny/OperationRedNose/blob/master/Documentation/Images/ORN-Ops-Teams-Sketch.jpg)
