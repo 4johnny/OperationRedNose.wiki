@@ -1,4 +1,4 @@
-h2. Welcome to Operation Red Nose!
+## Welcome to Operation Red Nose!
 
 Operation Red Nose (ORN) is a volunteer-based service available during the holidays, which provides rides at the request of people who are not safe to drive their vehicles.  A team is dispatched to the rider's location, to drive them and their vehicle home.  The rides are provided free of charge - but a donation is requested to support sports-based charities for children.
 
@@ -10,15 +10,15 @@ The Operation runs for a few weeks on-end during the holiday season.  On any par
 
 ORN is a loose network of multiple Operations, each running mostly independently in separate jurisdictions that often span multiple suburbs or even cities.  When a ride request starts in one jurisdiction, but ends in another, it is usually handed off from one driving team to another.
 
-h2. The Challenge
+## The Challenge
 
 It is not hard to imagine that coordinating all these moving parts is quite a challenging task.  Yet the excellent folks who volunteer their time, effort, vehicles, and yes patience, do so _manually_.  You heard that right:  They coordinate everything using phones, slips of paper, a big table, a map, their memory of city locations, and their wits!
 
 The challenge is to modernize this system with technology and applications to make the holiday season a little bit better for these volunteers, who are certainly deserving!
 
-For a list of initial requests from the Vancouver-region dispatch coordinator, see:  [Kidsport Operation Red Nose Requirements](https://github.com/4johnny/OperationRedNose/blob/master/Kidsport_Operation_Red_Nose_Requirements.docx)
+For a list of initial requests from the Vancouver-region dispatch coordinator, see:  [KidSport Operation Red Nose Requirements](https://github.com/4johnny/OperationRedNose/blob/master/KidSport-Operation-Red-Nose-Requirements.docx)
 
-h2. ORN Apps
+## ORN Apps
 
 The ORN Apps will be a suite of mobile apps for iPad and iPhone that interact to make the Operation run smoother, and to reduce a lot of the manual overhead and potential errors.
 
@@ -28,9 +28,11 @@ ORN Apps will include:
 * Driver App - iPhone app for driving teams to receive assigned rides, and to report status and location
 * Rider App - 
 
-A minimally viable ORN Ops App will be the initial app, followed by more features and apps in the future.  For a list of initial requirement stories see: [Trello: Operation Red Nose](https://trello.com/operationrednose)
+A minimally viable ORN Ops App will be the initial app, followed by more features and apps in the future.
 
-h2. Technology
+For a list of initial requirement stories see: [Trello: Operation Red Nose](https://trello.com/operationrednose)
+
+## Technology
 
 ORN Apps will leverage numerous iOS (Apple) mobile automated technology, but still operate in a manual-entry manner where possible.
 
