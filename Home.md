@@ -25,7 +25,7 @@ For more information about KidSport see: [Official: KidSport](http://www.kidspor
 The ORN Apps will be a suite of mobile apps for iPad and iPhone that interact to make the Operation run smoother, and to reduce a lot of the manual overhead and potential errors.
 
 ORN Apps will include:
-* Ops App - iPad app for Operations dispatcher to coordinate assigning driving teams to ride requests
+* Ops App - iPad app for Operations dispatchers to coordinate assigning driving teams to ride requests
 * Intake App - iPhone app for call-takers to capture and submit ride requests from riders
 * Driver App - iPhone app for driving teams to receive assigned rides, and to report status and location
 * Rider App - iPhone app for people to request a ride easily, including location
