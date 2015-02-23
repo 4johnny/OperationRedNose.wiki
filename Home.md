@@ -12,7 +12,7 @@ ORN is a loose network of multiple Operations, each running mostly independently
 
 ## The Challenge
 
-It is not hard to imagine that coordinating all these moving parts is quite a challenging task.  Yet the excellent folks who volunteer their time, effort, vehicles, and yes patience, do so _manually_.  You heard that right:  They coordinate everything using phones, slips of paper, a big table, a map, their memory of city locations, and their wits!
+It is not hard to imagine that coordinating all these moving parts is quite a challenging task.  Yet the excellent folks who volunteer their time, effort, vehicles, and yes patience, do so _manually_!  You read that right:  They coordinate everything using phones, slips of paper, a big table, a map, their memory of city locations, and their wits!
 
 The challenge is to modernize this system with technology and applications to make the holiday season a little bit better for these volunteers, who are certainly deserving!
 
@@ -47,3 +47,5 @@ Technologies include:
 * Tab-based GUI to change perspective from rides, to teams, to the map
 
 ## Screen Wireframe Sketches
+[ORN Ops Rides](https://github.com/4johnny/OperationRedNose/blob/master/Documentation/Images/ORN-Ops-Rides-Sketch.jpg)
+![ORN Ops Rides](https://github.com/4johnny/OperationRedNose/blob/master/Documentation/Images/ORN-Ops-Rides-Sketch.jpg)
