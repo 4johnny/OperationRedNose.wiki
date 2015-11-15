@@ -45,13 +45,3 @@ Technologies include:
 * Digital map display, including location pins for rides and driving teams
 * Geocoding street addresses to and from location coordinates
 * Tab-based GUI to change perspective from rides, to teams, to the map
-
-## Screen Wireframe Sketches
-[ORN Ops Rides Sketch](https://github.com/4johnny/OperationRedNose/blob/master/Documentation/Images/ORN-Ops-Rides-Sketch.jpg)
-![ORN Ops Rides Sketch](https://github.com/4johnny/OperationRedNose/blob/master/Documentation/Images/ORN-Ops-Rides-Sketch.jpg)
-
-[ORN Ops Teams Sketch](https://github.com/4johnny/OperationRedNose/blob/master/Documentation/Images/ORN-Ops-Teams-Sketch.jpg)
-![ORN Ops Teams Sketch](https://github.com/4johnny/OperationRedNose/blob/master/Documentation/Images/ORN-Ops-Teams-Sketch.jpg)
-
-[ORN Ops Map Sketch](https://github.com/4johnny/OperationRedNose/blob/master/Documentation/Images/ORN-Ops-Map-Sketch.jpg)
-![ORN Ops Map Sketch](https://github.com/4johnny/OperationRedNose/blob/master/Documentation/Images/ORN-Ops-Map-Sketch.jpg)
