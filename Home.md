@@ -24,8 +24,6 @@ ORN Apps will include:
 
 A minimally viable ORN Ops App will be the initial app, followed by more features and apps in the future.
 
-For a list of initial requirement stories see: [Trello: Operation Red Nose](https://trello.com/operationrednose)
-
 ## Technology
 
 ORN Apps will leverage numerous iOS (Apple) mobile automated technology, but still operate in a manual-entry manner where possible.
