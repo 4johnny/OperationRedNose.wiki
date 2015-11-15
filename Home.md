@@ -16,8 +16,6 @@ It is not hard to imagine that coordinating all these moving parts is quite a ch
 
 The challenge is to modernize this system with technology and applications to make the holiday season a little bit better for these volunteers, who are certainly deserving!
 
-For a list of initial requests from the Vancouver-region dispatch coordinator, see:  [KidSport Operation Red Nose Requirements](https://github.com/4johnny/OperationRedNose/blob/master/Documentation/KidSport-Operation-Red-Nose-Requirements.docx)
-
 For more information about KidSport see: [Official: KidSport](http://www.kidsportcanada.ca)
 
 ## ORN Apps
