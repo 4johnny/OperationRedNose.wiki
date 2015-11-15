@@ -19,9 +19,9 @@ The ORN Apps will be a suite of mobile apps for iPad and iPhone that interact to
 ORN already provides a _Customer App_ for people to request a ride easily: [Operations Red Nose Mobile App](https://operationrednose.com/mobile-applications)
 
 Planned ORN Apps:
-* _Ops App_ - iPad app for Operations dispatchers to coordinate assigning driving teams to ride requests
+* _Ops App_ - iPad app for Operations dispatchers to coordinate assigning driving teams to ride requests, and provide automated routing
 * _Intake App_ - iPhone app for call-takers to capture and submit ride requests from clients
-* _Navigator App_ - iPhone app for driving teams to receive assigned rides, get directions, and to report status and location
+* _Navigator App_ - iPhone app for driving teams to receive assigned rides, get directions, and report status and location
 
 A minimally viable ORN Ops App will be the initial app, followed by more features and apps in the future.
 
