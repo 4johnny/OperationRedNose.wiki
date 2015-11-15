@@ -7,9 +7,8 @@ The Operation runs for a few weeks on-end during the holiday season, generally s
 ORN is a loose network of multiple Operations, each running mostly independently in separate jurisdictions that often span multiple suburbs or even cities.  When a ride request starts in one jurisdiction, but ends in another, it is usually transferred from one driving team to another at an agreed transfer point.
 
 For more information see:
-* [Official: Operation Red Nose](https://operationrednose.com)
-* [Wikipedia: Operation Red Nose](http://en.wikipedia.org/w/index.php?title=Operation_Red_Nose)
-* [Official: KidSport](http://www.kidsportcanada.ca)
+* [Operation Red Nose](https://operationrednose.com) ([Wikipedia](http://en.wikipedia.org/w/index.php?title=Operation_Red_Nose))
+* [KidSport](http://www.kidsportcanada.ca)
 
 ## The Challenge
 
