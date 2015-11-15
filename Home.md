@@ -5,8 +5,9 @@ Operation Red Nose (ORN) is a volunteer-based service available during the holid
 For more information see:
 * [Official: Operation Red Nose](https://operationrednose.com)
 * [Wikipedia: Operation Red Nose](http://en.wikipedia.org/w/index.php?title=Operation_Red_Nose)
+* [Official: KidSport](http://www.kidsportcanada.ca)
 
-The Operation runs for a few weeks on-end during the holiday season, generally starting in November and ending early January.  On any particular day in the Vancouver region, there can be up to 400 calls for rides, and up to 50 driving teams servicing those rides.  Each driving team usually consists of 2 to 3 volunteers (designated driver, escort driver, navigator).  There are 3 to 4 call-takers, 3 to 4 team-dispatchers, and 1 to 2 dispatch coordinators.  All roles are staffed by volunteers.
+The Operation runs for a few weeks on-end during the holiday season, generally starting in late November and ending early January.  On any particular day in the Vancouver region, there can be up to 400 calls for rides, and up to 50 driving teams servicing those rides.  Each driving team usually consists of 2 to 3 volunteers (designated driver, escort driver, navigator).  There are 3 to 4 call-takers, 3 to 4 team-dispatchers, and 1 to 2 dispatch coordinators.  All roles are staffed by volunteers.
 
 ORN is a loose network of multiple Operations, each running mostly independently in separate jurisdictions that often span multiple suburbs or even cities.  When a ride request starts in one jurisdiction, but ends in another, it is usually transferred from one driving team to another at an agreed transfer point.
 
@@ -14,9 +15,7 @@ ORN is a loose network of multiple Operations, each running mostly independently
 
 It is not hard to imagine that coordinating all these moving parts is quite a challenging task.  Yet the excellent folks who volunteer their time, effort, vehicles, and yes patience, do so _manually_!  You read that right:  They coordinate everything using phones, slips of paper, a big table, a map, their memory of city locations, and their wits!
 
-The challenge is to modernize this system with technology and applications to make the holiday season a little bit better for these volunteers, who are certainly deserving!
-
-For more information about KidSport see: [Official: KidSport](http://www.kidsportcanada.ca)
+The challenge is to modernize this system with technology and applications to make the holiday season a little bit better for these volunteers, who are certainly deserving!  And the more effective and efficient they are, the more rides they can provide - saving even more lives.
 
 ## ORN Apps
 
