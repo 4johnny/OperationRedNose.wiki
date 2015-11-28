@@ -2,7 +2,7 @@
 
 [Operation Red Nose (ORN)](https://operationrednose.com) is a volunteer-based service available during the holidays, which provides rides at the request of people who are not safe to drive their vehicles.  A team is dispatched to the client's location, to drive them and their vehicle home.  The rides are provided free of charge - but a donation is requested to support charities for local youth (for example, [KidSport](http://www.kidsportcanada.ca)).
 
-The Operation runs for a few weeks on-end during the holiday season, generally starting in late November and ending early January.  On any particular day in the Vancouver region, there can be up to 400 calls for rides, and up to 50 driving teams servicing those rides.  Each driving team usually consists of 2 to 3 volunteers (designated driver, escort driver, navigator).  There are 3 to 4 call-takers, 3 to 4 team-dispatchers, and 1 to 2 dispatch coordinators.  All roles are staffed by volunteers.
+The Operation runs for a few weekends during the holiday season, generally starting in late November and ending early January.  On any particular day in the Vancouver region, there can be up to 400 calls for rides, and up to 40 driving teams servicing those rides.  A typical driving team consists of 3 volunteers (designated driver, escort driver, navigator).  There are 3 to 4 call-takers, 3 to 4 team-dispatchers, and 1 to 2 dispatch coordinators.  All roles are staffed by volunteers.
 
 ORN is a loose network of multiple Operations, each running mostly independently in separate jurisdictions that often span multiple suburbs or even cities.  When a ride request starts in one jurisdiction, but ends in another, it is usually transferred from one driving team to another at an agreed transfer point.
 
