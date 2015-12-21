@@ -30,7 +30,7 @@ A minimally viable ORN Ops App will be the initial app, followed by more feature
 ORN Apps will leverage numerous iOS (Apple) mobile automated technology, but still operate in a manual-entry manner where possible.
 
 Technologies include:
-* Cell-phone calls
+* Mobile calls
 * Cloud-based infrastructure for storing and transferring ride requests and statistics
 * Location determination via GPS, wifi, and/or cell
 * Digital map display, including location pins for rides and driving teams
